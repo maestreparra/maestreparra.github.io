@@ -103,7 +103,7 @@ test.describe("P9-QA — visible publication status on every Case Study route", 
 });
 
 test.describe("P9-QA — verified external actions and the internal Contact action", () => {
-  test("VitaLink links safely to the verified live site and the public repository, never to Express", async ({ page }) => {
+  test("VitaLink links safely to both public sites and the public repository", async ({ page }) => {
     await page.goto("/en/work/vitalink-digital-ecosystem/");
     const site = page.getByRole("link", { name: "View VitaLink Courier" });
     await expect(site).toHaveAttribute("href", "https://www.vitalinkcouriers.com/");
@@ -111,10 +111,9 @@ test.describe("P9-QA — verified external actions and the internal Contact acti
     await expect(site).toHaveAttribute("rel", "noreferrer noopener");
     const repo = page.getByRole("link", { name: "Review GitHub" });
     await expect(repo).toHaveAttribute("href", "https://github.com/maestreparra/vitalink-digital-ecosystem");
-    const hrefs = await page.locator("a[href]").evaluateAll((links) => links.map((l) => l.getAttribute("href")));
-    for (const href of hrefs) {
-      expect(href).not.toContain("express.vitalinkcouriers.com");
-    }
+    const express = page.getByRole("link", { name: "View VitaLink Express" });
+    await expect(express).toHaveAttribute("href", "https://express.vitalinkcouriers.com/express");
+    await expect(express).toHaveAttribute("rel", "noreferrer noopener");
   });
 
   test("BM Envíos links safely to the public repository and internally to Contact, with no client-website link", async ({
@@ -136,7 +135,7 @@ test.describe("P9-QA — evidence figures render the approved images with captio
     // One <img> per breakpoint (mobile/desktop figure-box height), same authorized source.
     const image = page.locator("img[src*='vitalink-case-study-cover']");
     await expect(image).toHaveCount(2);
-    await expect(page.locator("figcaption")).toContainText("Cover autorizado");
+    await expect(page.locator('section[aria-labelledby="evidence-heading"] figcaption')).toContainText("Cover autorizado");
   });
 
   test("BM Envíos ES renders the ES desktop and mobile evidence images in the DOM", async ({ page }) => {
@@ -245,7 +244,7 @@ test.describe("P9 Sol takeover — exact mobile facts, limitations, links, and b
       path: "/es/proyectos/vitalink-digital-ecosystem/",
       breadcrumb: "VITALINK",
       facts: ["tests aprobados", "rutas prerenderizadas", "bundle raw reducido", "paridad ES/EN", "orígenes canonical", "vulnerabilidades"],
-      limitations: "Sin claims de conversión o ingresos. Sin pagos, tracking ni backend. Express no es enlace activo mientras responda 404.",
+      limitations: "Los resultados técnicos corresponden a la edición pública documentada.",
       linksTitle: "Explora el caso.",
       linksBody: "Producto y código verificables.",
     },
@@ -253,7 +252,7 @@ test.describe("P9 Sol takeover — exact mobile facts, limitations, links, and b
       path: "/en/work/vitalink-digital-ecosystem/",
       breadcrumb: "VITALINK",
       facts: ["passing tests", "prerendered routes", "raw bundle reduction", "ES/EN parity", "canonical origins", "vulnerabilities"],
-      limitations: "No conversion or revenue claims. No payments, tracking, or backend. Express stays inactive while returning 404.",
+      limitations: "Technical results reflect the documented public edition.",
       linksTitle: "Explore the case.",
       linksBody: "Inspectable product and code.",
     },
@@ -397,7 +396,7 @@ test.describe("mobile case-study introduction cards use content-driven height", 
   }
 });
 
-test.describe("desktop case-study page height remains within ±5% of the frozen Figma frame", () => {
+test.describe("original desktop case-study sections remain within ±5% of the frozen Figma frame", () => {
   const frozenHeights: Array<{ path: string; width: number; figmaHeight: number; node: string }> = [
     { path: "/es/proyectos/vitalink-digital-ecosystem/", width: 1440, figmaHeight: 4592, node: "46:86" },
     { path: "/en/work/vitalink-digital-ecosystem/", width: 1440, figmaHeight: 4544, node: "46:254" },
@@ -409,7 +408,11 @@ test.describe("desktop case-study page height remains within ±5% of the frozen 
     test(`${routePath} at ${width}px is within ±5% of frozen Figma node ${node} (${figmaHeight}px)`, async ({ page }) => {
       await page.setViewportSize({ width, height: 900 });
       await page.goto(routePath);
-      const actual = await page.evaluate(() => document.documentElement.scrollHeight);
+      const actual = await page.evaluate(() => {
+        // The expanded VitaLink gallery is outside the original Figma frame.
+        const gallery = document.querySelector('section[aria-labelledby="vitalink-visual-heading"]');
+        return document.documentElement.scrollHeight - (gallery?.getBoundingClientRect().height ?? 0);
+      });
       const tolerance = figmaHeight * 0.05;
       expect(
         Math.abs(actual - figmaHeight),

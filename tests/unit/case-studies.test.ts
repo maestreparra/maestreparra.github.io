@@ -107,19 +107,15 @@ describe("P9-QA — VitaLink content and link boundary", () => {
     expect(vitalink.publicationStatus).toBe("published");
   });
 
-  it("exposes exactly two external actions: the verified live site and the public repository", () => {
-    expect(vitalink.actions).toHaveLength(2);
+  it("links to both public VitaLink sites and the public repository", () => {
+    expect(vitalink.actions).toHaveLength(3);
     for (const action of vitalink.actions) {
       expect(action.external).toBe(true);
     }
     const hrefs = vitalink.actions.filter((a) => a.external).map((a) => a.href);
     expect(hrefs).toContain("https://www.vitalinkcouriers.com/");
+    expect(hrefs).toContain("https://express.vitalinkcouriers.com/express");
     expect(hrefs).toContain("https://github.com/maestreparra/vitalink-digital-ecosystem");
-  });
-
-  it("never links to the VitaLink Express route, which returns 404", () => {
-    const serialized = JSON.stringify(vitalink);
-    expect(serialized).not.toContain("express.vitalinkcouriers.com");
   });
 
   it("declares no conversion/revenue/traffic/ranking claim in its limitations copy", () => {
@@ -276,13 +272,13 @@ describe("P9 Correction Attempt 2 (QA-01) — exact condensed mobile copy extrac
       vitalink: {
         es: {
           facts: ["tests aprobados", "rutas prerenderizadas", "bundle raw reducido", "paridad ES/EN", "orígenes canonical", "vulnerabilidades"],
-          limitations: "Sin claims de conversión o ingresos. Sin pagos, tracking ni backend. Express no es enlace activo mientras responda 404.",
+          limitations: "Los resultados técnicos corresponden a la edición pública documentada.",
           linksTitle: "Explora el caso.",
           linksBody: "Producto y código verificables.",
         },
         en: {
           facts: ["passing tests", "prerendered routes", "raw bundle reduction", "ES/EN parity", "canonical origins", "vulnerabilities"],
-          limitations: "No conversion or revenue claims. No payments, tracking, or backend. Express stays inactive while returning 404.",
+          limitations: "Technical results reflect the documented public edition.",
           linksTitle: "Explore the case.",
           linksBody: "Inspectable product and code.",
         },

@@ -337,11 +337,11 @@ export const caseStudies: Record<CaseStudyId, CaseStudyContent> = {
     },
     limitationsTitle: { es: "Límites declarados", en: "Declared limitations", mobile: { es: "Límites", en: "Limitations" } },
     limitationsBody: {
-      es: "No se afirma impacto en conversión, ingresos, tráfico o posicionamiento. La edición pública no incluye pagos, tracking, backend de cotizaciones ni integraciones operativas. VitaLink Express no se presenta como enlace activo mientras su ruta pública responda 404.",
-      en: "No claims are made about conversion, revenue, traffic, or ranking. The public edition excludes payments, tracking, quote backend, and operational integrations. VitaLink Express is not shown as an active link while its public route returns 404.",
+      es: "Los resultados técnicos corresponden a la edición pública documentada. Esa edición cubre la experiencia web y el contacto para cotizaciones. No se afirma impacto en conversión, ingresos, tráfico o posicionamiento.",
+      en: "Technical results reflect the documented public edition. That edition covers the web experience and quote inquiries. No claims are made about conversion, revenue, traffic, or ranking.",
       mobile: {
-        es: "Sin claims de conversión o ingresos. Sin pagos, tracking ni backend. Express no es enlace activo mientras responda 404.",
-        en: "No conversion or revenue claims. No payments, tracking, or backend. Express stays inactive while returning 404.",
+        es: "Los resultados técnicos corresponden a la edición pública documentada.",
+        en: "Technical results reflect the documented public edition.",
       },
     },
     linksTitle: { es: "Revisa la experiencia y su arquitectura.", en: "Review the experience and architecture.", mobile: { es: "Explora el caso.", en: "Explore the case." } },
@@ -355,6 +355,12 @@ export const caseStudies: Record<CaseStudyId, CaseStudyContent> = {
         label: { es: "Ver VitaLink Courier", en: "View VitaLink Courier", mobile: { es: "Ver Courier", en: "View Courier" } },
         href: "https://www.vitalinkcouriers.com/",
         variant: "primary",
+        external: true,
+      },
+      {
+        label: { es: "Ver VitaLink Express", en: "View VitaLink Express", mobile: { es: "Ver Express", en: "View Express" } },
+        href: "https://express.vitalinkcouriers.com/express",
+        variant: "secondary",
         external: true,
       },
       {

@@ -12,6 +12,7 @@ import { EvidenceFigure } from "@/components/ui/EvidenceFigure";
 import { FactGrid } from "@/components/ui/FactGrid";
 import { LimitationsPanel } from "@/components/ui/LimitationsPanel";
 import { ExternalLinkGroup } from "@/components/ui/ExternalLinkGroup";
+import { VitalinkVisualEvidence } from "./VitalinkVisualEvidence";
 import styles from "./CaseStudyTemplate.module.css";
 
 export interface CaseStudyTemplateProps {
@@ -124,6 +125,8 @@ export function CaseStudyTemplate({ caseId, locale }: CaseStudyTemplateProps) {
             </div>
           </div>
         </section>
+
+        {caseId === "vitalink" && <VitalinkVisualEvidence locale={locale} />}
 
         <section className={styles.sectionTight} aria-label={localizeResponsive(c.challengeSectionLabel, locale).desktop}>
           <div className={styles.inner}>
