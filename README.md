@@ -23,6 +23,7 @@ Spanish is the default language. English is available through explicit localized
 | `/es/proyectos/pilotorb-business-intelligence/` | `/en/work/pilotorb-business-intelligence/` |
 | `/es/proyectos/appliedxl-ai-data-platform/` | `/en/work/appliedxl-ai-data-platform/` |
 | `/es/proyectos/ronald-parra-digital-health-ecosystem/` | `/en/work/ronald-parra-digital-health-ecosystem/` |
+| `/es/proyectos/vitacrm/` | `/en/work/vitacrm/` |
 
 ## Product and engineering approach
 

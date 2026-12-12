@@ -22,7 +22,8 @@ export type PublicRouteKey =
   | "meeco"
   | "pilotorb"
   | "appliedxl"
-  | "ronald-parra";
+  | "ronald-parra"
+  | "vitacrm";
 
 export interface PublicRouteEntry {
   key: PublicRouteKey;
@@ -99,6 +100,12 @@ export const publicRoutes: Record<PublicRouteKey, PublicRouteEntry> = {
     paths: { es: "/es/proyectos/appliedxl-ai-data-platform/", en: "/en/work/appliedxl-ai-data-platform/" },
     indexable: true,
     template: "single-flow-case-study",
+  },
+  vitacrm: {
+    key: "vitacrm",
+    paths: { es: "/es/proyectos/vitacrm/", en: "/en/work/vitacrm/" },
+    indexable: true,
+    template: "case-study",
   },
   "ronald-parra": {
     key: "ronald-parra",

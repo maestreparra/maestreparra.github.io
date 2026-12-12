@@ -92,15 +92,15 @@ test.describe("P7-QA-01 — Contact mobile matches the frozen Figma composition 
     // which legitimately grows the page beyond the pre-P5 Figma frame
     // (23:6). Updated again after adding the PilotOrb card, then again
     // after adding AppliedXL (D-030, sixth card completing the 3x2 grid),
-    // and again for the authorized Ronald Parra case (seventh card).
+    // and again for the Ronald Parra and VitaCRM case studies.
     // This is the measured post-P5 static-export baseline, not a new Figma
     // cross-check — that remains pending Sol's independent QA.
     await page.setViewportSize({ width: 390, height: 900 });
     await page.goto("/es/proyectos/");
     const workHeight = await page.evaluate(() => document.documentElement.scrollHeight);
     expect(
-      Math.abs(workHeight - 5589),
-      "Work ES 390px measured baseline after the Ronald Parra case (5589px)",
+      Math.abs(workHeight - 6085),
+      "Work ES 390px measured baseline after the VitaCRM case (6085px)",
     ).toBeLessThanOrEqual(80);
 
     // About's own +173px (+3.7%) gap versus Figma pre-dates this correction

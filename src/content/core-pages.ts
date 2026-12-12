@@ -136,7 +136,7 @@ export interface WorkProjectContent {
    * study instead of the external repository (P9-QA: Work-card migration,
    * only once all four case-study routes exist).
    */
-  caseStudyRouteKey?: "vitalink" | "bm-envios" | "licendi" | "meeco" | "pilotorb" | "appliedxl" | "ronald-parra";
+  caseStudyRouteKey?: "vitalink" | "bm-envios" | "licendi" | "meeco" | "pilotorb" | "appliedxl" | "ronald-parra" | "vitacrm";
 }
 
 export interface WorkContent {
@@ -170,6 +170,23 @@ export const workContent: WorkContent = {
     en: "Each status distinguishes published evidence from work that is still undergoing visual refinement.",
   },
   projects: [
+    {
+      id: "vitacrm",
+      publicationStatus: "published",
+      status: { es: "CASO PUBLICADO", en: "PUBLISHED CASE STUDY" },
+      title: { es: "VitaCRM · Operación de mensajería", en: "VitaCRM · Courier Operations" },
+      summary: {
+        es: "Flujos de conducción, contabilidad y aprobación por roles en una aplicación web responsive, con evidencia visual y una demo con datos ficticios.",
+        en: "Driver, accounting, and approval workflows in a responsive web app, with visual evidence and a demo using fictional records.",
+      },
+      scope: {
+        es: "PRODUCT DESIGN · SISTEMA DE DISEÑO · UX ENGINEERING",
+        en: "PRODUCT DESIGN · DESIGN SYSTEM · UX ENGINEERING",
+      },
+      action: { es: "Ver caso completo", en: "Read the case study" },
+      repositoryUrl: "https://github.com/maestreparra/vitacrm-portfolio-demo",
+      caseStudyRouteKey: "vitacrm",
+    },
     {
       id: "ronald-parra",
       publicationStatus: "published",

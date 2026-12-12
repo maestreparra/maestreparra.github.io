@@ -17,6 +17,7 @@ const contentTypes = {
   ".json": "application/json; charset=utf-8",
   ".svg": "image/svg+xml",
   ".webp": "image/webp",
+  ".png": "image/png",
 };
 
 async function resolveFile(urlPath) {

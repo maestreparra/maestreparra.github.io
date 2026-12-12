@@ -83,6 +83,7 @@ describe("P9 Architecture Amendment 1 — primary-navigation subset stays typed 
       "pilotorb",
       "appliedxl",
       "ronald-parra",
+      "vitacrm",
     ];
     expect([...publicRouteKeys].sort()).toEqual([...expectedKeys].sort());
     for (const key of expectedKeys) {

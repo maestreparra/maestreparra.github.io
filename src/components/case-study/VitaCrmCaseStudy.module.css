@@ -1,0 +1,81 @@
+.main {
+  width: min(100%, 1280px);
+  margin-inline: auto;
+  padding: 32px var(--spacing-lg) 72px;
+}
+
+.hero,
+.section,
+.gallery {
+  display: grid;
+  gap: var(--spacing-lg);
+}
+
+.hero {
+  margin-block: var(--spacing-lg) 64px;
+  align-items: center;
+}
+
+.intro {
+  display: grid;
+  gap: var(--spacing-lg);
+}
+
+.role {
+  font: var(--text-body-medium);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.section + .section {
+  margin-top: 64px;
+}
+
+.section h2 {
+  font: var(--text-heading-h3);
+  margin: 0;
+}
+
+.section > p,
+.figure figcaption p {
+  font: var(--text-body-medium);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.figure {
+  display: grid;
+  align-content: start;
+  gap: var(--spacing-md);
+  min-width: 0;
+  margin: 0;
+}
+
+.artwork {
+  display: block;
+  background: var(--color-bg-surface);
+  border-radius: var(--radius-md);
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-md);
+}
+
+.figure h3 {
+  font: var(--text-heading-h4);
+  margin: 0 0 var(--spacing-xs);
+}
+
+@media (min-width: 768px) {
+  .hero,
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero {
+    gap: var(--spacing-xl);
+  }
+}

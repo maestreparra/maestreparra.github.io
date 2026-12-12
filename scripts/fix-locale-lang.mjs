@@ -28,6 +28,7 @@ const EXPECTED_RELATIVE_PATHS = [
   "work/pilotorb-business-intelligence/index.html",
   "work/appliedxl-ai-data-platform/index.html",
   "work/ronald-parra-digital-health-ecosystem/index.html",
+  "work/vitacrm/index.html",
 ].sort();
 
 async function walk(dir) {

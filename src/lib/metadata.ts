@@ -109,6 +109,13 @@ const routeMetadataCopy: Record<PublicRouteKey, { title: Record<Locale, string>;
       en: "Case study covering discovery, information architecture, and data visualization for a B2B SaaS AI and scientific-data platform.",
     },
   },
+  vitacrm: {
+    title: { es: "VitaCRM: Diseño de producto y UX Engineering | Giomar Maestre", en: "VitaCRM: Product Design & UX Engineering | Giomar Maestre" },
+    description: {
+      es: "Caso de estudio sobre flujos por rol, sistemas de diseño y desarrollo web responsive para la operación de mensajería de VitaLink.",
+      en: "A case study on role-based workflows, design systems, and responsive web engineering for VitaLink courier operations.",
+    },
+  },
   "ronald-parra": {
     title: {
       es: "Dr. Ronald Parra: Product Design y UX Engineering | Giomar Maestre",
@@ -138,6 +145,7 @@ const socialImageSlug: Record<PublicRouteKey, string> = {
   pilotorb: "pilotorb",
   appliedxl: "appliedxl",
   "ronald-parra": "ronald-parra",
+  vitacrm: "vitacrm",
 };
 
 /**
@@ -158,7 +166,8 @@ export function buildRouteMetadata(routeKey: PublicRouteKey, locale: Locale): Me
           routeKey === "meeco" ||
           routeKey === "pilotorb" ||
           routeKey === "appliedxl" ||
-          routeKey === "ronald-parra"
+          routeKey === "ronald-parra" ||
+          routeKey === "vitacrm"
         ? "article"
         : "website";
 
