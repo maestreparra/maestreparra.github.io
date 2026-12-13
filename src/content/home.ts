@@ -186,7 +186,7 @@ export const homeContent: HomeContent = {
         },
         scope: { es: "ESTRATEGIA · MARCA · UX/UI · ANGULAR", en: "STRATEGY · BRAND · UX/UI · ANGULAR" },
         action: { es: "Ver caso →", en: "View case →" },
-        repositoryUrl: "https://github.com/maestreparra/vitalink-digital-ecosystem",
+        repositoryUrl: "https://github.com/maestreparra/vitalink-portfolio-demo",
       },
       {
         id: "bm-envios",
@@ -209,7 +209,7 @@ export const homeContent: HomeContent = {
         },
         scope: { es: "RESEARCH · IA · UX/UI · NEXT.JS", en: "RESEARCH · IA · UX/UI · NEXT.JS" },
         action: { es: "Ver proyecto →", en: "View project →" },
-        repositoryUrl: "https://github.com/maestreparra/bm-envios-digital-platform",
+        repositoryUrl: "https://github.com/maestreparra/bm-envios-portfolio-demo",
       },
       {
         id: "licendi",

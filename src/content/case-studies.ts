@@ -365,7 +365,7 @@ export const caseStudies: Record<CaseStudyId, CaseStudyContent> = {
       },
       {
         label: { es: "Revisar GitHub", en: "Review GitHub", mobile: { es: "GitHub", en: "GitHub" } },
-        href: "https://github.com/maestreparra/vitalink-digital-ecosystem",
+        href: "https://github.com/maestreparra/vitalink-portfolio-demo",
         variant: "secondary",
         external: true,
       },
@@ -629,7 +629,7 @@ export const caseStudies: Record<CaseStudyId, CaseStudyContent> = {
     actions: [
       {
         label: { es: "Revisar GitHub", en: "Review GitHub", mobile: { es: "GitHub", en: "GitHub" } },
-        href: "https://github.com/maestreparra/bm-envios-digital-platform",
+        href: "https://github.com/maestreparra/bm-envios-portfolio-demo",
         variant: "secondary",
         external: true,
       },

@@ -115,7 +115,7 @@ describe("P9-QA — VitaLink content and link boundary", () => {
     const hrefs = vitalink.actions.filter((a) => a.external).map((a) => a.href);
     expect(hrefs).toContain("https://www.vitalinkcouriers.com/");
     expect(hrefs).toContain("https://express.vitalinkcouriers.com/express");
-    expect(hrefs).toContain("https://github.com/maestreparra/vitalink-digital-ecosystem");
+    expect(hrefs).toContain("https://github.com/maestreparra/vitalink-portfolio-demo");
   });
 
   it("declares no conversion/revenue/traffic/ranking claim in its limitations copy", () => {
@@ -138,7 +138,7 @@ describe("P9-QA — BM Envíos content and link boundary", () => {
     const external = bmEnvios.actions.filter((a) => a.external);
     const internal = bmEnvios.actions.filter((a) => !a.external);
     expect(external).toHaveLength(1);
-    expect(external[0]!.href).toBe("https://github.com/maestreparra/bm-envios-digital-platform");
+    expect(external[0]!.href).toBe("https://github.com/maestreparra/bm-envios-portfolio-demo");
     expect(internal).toHaveLength(1);
     expect(internal[0]!).toMatchObject({ internalRouteKey: "contact" });
   });

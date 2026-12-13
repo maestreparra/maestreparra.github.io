@@ -47,12 +47,12 @@ test.describe("P4-QA-04 — CTA and project-link behavior", () => {
   test("project actions are real links to the approved public repositories", async ({ page }) => {
     await page.goto("/es/");
     const vitalinkLink = page.getByRole("link", { name: /Ver caso →/ });
-    await expect(vitalinkLink).toHaveAttribute("href", "https://github.com/maestreparra/vitalink-digital-ecosystem");
+    await expect(vitalinkLink).toHaveAttribute("href", "https://github.com/maestreparra/vitalink-portfolio-demo");
     await expect(vitalinkLink).toHaveAttribute("rel", /noreferrer/);
     await expect(vitalinkLink).toHaveAttribute("target", "_blank");
 
     const bmLink = page.getByRole("link", { name: /Ver proyecto →/ });
-    await expect(bmLink).toHaveAttribute("href", "https://github.com/maestreparra/bm-envios-digital-platform");
+    await expect(bmLink).toHaveAttribute("href", "https://github.com/maestreparra/bm-envios-portfolio-demo");
   });
 });
 

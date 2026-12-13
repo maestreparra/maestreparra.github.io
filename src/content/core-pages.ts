@@ -218,7 +218,7 @@ export const workContent: WorkContent = {
       },
       scope: { es: "RESEARCH · IA · UX/UI · NEXT.JS", en: "RESEARCH · INFORMATION ARCHITECTURE · UX/UI · NEXT.JS · I18N" },
       action: { es: "Ver proyecto →", en: "View project →" },
-      repositoryUrl: "https://github.com/maestreparra/bm-envios-digital-platform",
+      repositoryUrl: "https://github.com/maestreparra/bm-envios-portfolio-demo",
       caseStudyRouteKey: "bm-envios",
     },
     {
@@ -237,7 +237,7 @@ export const workContent: WorkContent = {
       // shipping English text on the Spanish route.
       scope: { es: "ESTRATEGIA · MARCA · UX/UI · ANGULAR", en: "PRODUCT STRATEGY · BRANDING · UX/UI · ANGULAR · I18N" },
       action: { es: "Ver caso →", en: "Read case →" },
-      repositoryUrl: "https://github.com/maestreparra/vitalink-digital-ecosystem",
+      repositoryUrl: "https://github.com/maestreparra/vitalink-portfolio-demo",
       caseStudyRouteKey: "vitalink",
     },
     {

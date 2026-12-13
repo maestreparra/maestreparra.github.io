@@ -110,7 +110,7 @@ test.describe("P9-QA — verified external actions and the internal Contact acti
     await expect(site).toHaveAttribute("target", "_blank");
     await expect(site).toHaveAttribute("rel", "noreferrer noopener");
     const repo = page.getByRole("link", { name: "Review GitHub" });
-    await expect(repo).toHaveAttribute("href", "https://github.com/maestreparra/vitalink-digital-ecosystem");
+    await expect(repo).toHaveAttribute("href", "https://github.com/maestreparra/vitalink-portfolio-demo");
     const express = page.getByRole("link", { name: "View VitaLink Express" });
     await expect(express).toHaveAttribute("href", "https://express.vitalinkcouriers.com/express");
     await expect(express).toHaveAttribute("rel", "noreferrer noopener");
@@ -121,7 +121,7 @@ test.describe("P9-QA — verified external actions and the internal Contact acti
   }) => {
     await page.goto("/es/proyectos/bm-envios-digital-experience/");
     const repo = page.getByRole("link", { name: "Revisar GitHub" });
-    await expect(repo).toHaveAttribute("href", "https://github.com/maestreparra/bm-envios-digital-platform");
+    await expect(repo).toHaveAttribute("href", "https://github.com/maestreparra/bm-envios-portfolio-demo");
     await expect(repo).toHaveAttribute("target", "_blank");
     const contactAction = page.getByRole("link", { name: "Hablemos" });
     await expect(contactAction).toHaveAttribute("href", "/es/contacto/");

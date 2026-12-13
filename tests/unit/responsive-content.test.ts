@@ -110,12 +110,12 @@ describe("P4-QA-04 — #method anchor", () => {
 describe("P4-QA-04 — project repository links", () => {
   it("VitaLink points to its approved public repository", () => {
     const vitalink = homeContent.selectedWork.projects.find((project) => project.id === "vitalink");
-    expect(vitalink?.repositoryUrl).toBe("https://github.com/maestreparra/vitalink-digital-ecosystem");
+    expect(vitalink?.repositoryUrl).toBe("https://github.com/maestreparra/vitalink-portfolio-demo");
   });
 
   it("BM Envios points to its approved public repository", () => {
     const bmEnvios = homeContent.selectedWork.projects.find((project) => project.id === "bm-envios");
-    expect(bmEnvios?.repositoryUrl).toBe("https://github.com/maestreparra/bm-envios-digital-platform");
+    expect(bmEnvios?.repositoryUrl).toBe("https://github.com/maestreparra/bm-envios-portfolio-demo");
   });
 });
 

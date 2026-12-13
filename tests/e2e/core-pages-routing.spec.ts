@@ -139,7 +139,7 @@ test.describe("P9-QA — Work-card actions migrated to the internal case-study r
   }) => {
     await page.goto("/es/proyectos/vitalink-digital-ecosystem/");
     const repoLink = page.getByRole("link", { name: "Revisar GitHub" });
-    await expect(repoLink).toHaveAttribute("href", "https://github.com/maestreparra/vitalink-digital-ecosystem");
+    await expect(repoLink).toHaveAttribute("href", "https://github.com/maestreparra/vitalink-portfolio-demo");
     await expect(repoLink).toHaveAttribute("target", "_blank");
     await expect(repoLink).toHaveAttribute("rel", "noreferrer noopener");
   });
