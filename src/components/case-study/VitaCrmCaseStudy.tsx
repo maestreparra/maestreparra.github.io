@@ -100,16 +100,6 @@ export function VitaCrmCaseStudy({ locale }: { locale: Locale }) {
           </div>
         </CaseSection>
 
-        <CaseSection id="vitacrm-decisions" title={es ? "Decisiones de producto" : "Product decisions"}>
-          <DecisionList decisions={c.decisions.map(item => ({ title: item.title[locale], body: item.body[locale] }))} />
-          <div className={editorial.evidenceGrid}>
-            <CaseFigure art={review} locale={locale} />
-            <CaseFigure art={driver} locale={locale} />
-            <CaseFigure art={accounting} locale={locale} />
-            <CaseFigure art={system} locale={locale} />
-          </div>
-        </CaseSection>
-
         <section className={`${editorial.section} ${editorial.phaseSection}`} aria-labelledby="vitacrm-evolution">
           <div className={editorial.inner}>
             <p className={editorial.label}>{es ? "EVOLUCIÓN DEL PROYECTO" : "PROJECT EVOLUTION"}</p>
@@ -127,6 +117,22 @@ export function VitaCrmCaseStudy({ locale }: { locale: Locale }) {
             </ol>
           </div>
         </section>
+
+        <CaseSection id="vitacrm-decisions" title={es ? "Decisiones de producto" : "Product decisions"}>
+          <DecisionList decisions={c.decisions.map(item => ({ title: item.title[locale], body: item.body[locale] }))} />
+        </CaseSection>
+
+        <CaseSection id="vitacrm-screens" title={es ? "Pantallas de VitaCRM" : "VitaCRM screens"}>
+          <p className={study.body}>
+            {es ? "Recorridos de conducción, contabilidad y revisión con datos ficticios." : "Driver, accounting, and review workflows with fictional data."}
+          </p>
+          <div className={editorial.evidenceGrid}>
+            <CaseFigure art={review} locale={locale} />
+            <CaseFigure art={driver} locale={locale} />
+            <CaseFigure art={accounting} locale={locale} />
+            <CaseFigure art={system} locale={locale} />
+          </div>
+        </CaseSection>
 
         <CaseSection id="vitacrm-evaluation" title={es ? "Evaluación y selección" : "Evaluation and selection"}>
           <div className={study.contextCards}>

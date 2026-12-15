@@ -17,6 +17,14 @@ for (const variant of variants) {
       await expect(page.getByRole("heading", { level: 1 })).toContainText("VitaCRM");
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", `https://maestreparra.github.io${variant.path}`);
       await expect(page.locator(`header a[href="${variant.alternate}"]`).first()).toBeAttached();
+      const sections = await page.locator("main section[aria-labelledby]").evaluateAll(
+        (nodes) => nodes.map((node) => node.getAttribute("aria-labelledby")),
+      );
+      expect(sections).toEqual([
+        "vitacrm-context", "vitacrm-evolution", "vitacrm-decisions", "vitacrm-screens",
+        "vitacrm-evaluation", "vitacrm-verification", "vitacrm-summary",
+      ]);
+      await expect(page.locator('section[aria-labelledby="vitacrm-screens"] figure')).toHaveCount(4);
       const artwork = page.locator("main img[src*='/vitacrm/']");
       await expect(artwork).toHaveCount(6);
       for (const image of await artwork.all()) {

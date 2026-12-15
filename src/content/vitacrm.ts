@@ -109,8 +109,8 @@ export const vitaCrmCase = {
     {
       title: copy("Mi responsabilidad", "My responsibility"),
       body: copy(
-        "Traduje los escenarios y restricciones de VitaLink en recorridos, permisos y criterios de aceptación. Definí qué debía introducir cada rol, qué podía quedar como borrador y qué debía confirmarse antes de afectar el estado de cuenta. Diseñé los prototipos para tres tamaños, participé en la implementación y contrasté flujos y entregables contra los criterios acordados.",
-        "I turned VitaLink’s scenarios and constraints into journeys, permissions, and acceptance criteria. I defined what each role needed to enter, what could remain a draft, and what needed confirmation before reaching the statement. I designed prototypes for three screen sizes, contributed to implementation, and checked flows and deliverables against the agreed criteria.",
+        "Trabajé con Ronald y su equipo a partir de conversaciones, audios y hojas de cálculo. Definimos qué registra cada rol y quién confirma el servicio. Diseñé los flujos y participé en la implementación y la validación del piloto.",
+        "I worked with Ronald and his team through conversations, voice notes, and spreadsheets. We defined what each role records and who confirms the service. I designed the workflows and contributed to the implementation and validation of the pilot.",
       ),
     },
   ],
@@ -153,7 +153,7 @@ export const vitaCrmCase = {
   evaluation: [
     {
       title: copy("Una web responsive para el piloto", "One responsive web app for the pilot"),
-      body: copy("El discovery comparó Angular, React y Next.js en frontend y opciones relacionales y documentales para los datos. El piloto quedó en Angular y TypeScript, con NestJS y PostgreSQL. La selección permitió trabajar con el patrón de interfaz existente y representar servicios, eventos y movimientos relacionados de forma explícita.", "Discovery compared Angular, React, and Next.js for the frontend and relational and document-oriented storage options. The pilot used Angular and TypeScript with NestJS and PostgreSQL. The choice let the team reuse the interface patterns and represent related services, events, and movements explicitly."),
+      body: copy("Angular y TypeScript para la interfaz. NestJS y PostgreSQL para permisos, servicios, cobros, gastos y exportación XLSX. El piloto se empaquetó con Docker y se desplegó en Railway.", "Angular and TypeScript power the interface. NestJS and PostgreSQL support permissions, services, collections, expenses, and XLSX export. The pilot was packaged with Docker and deployed on Railway."),
     },
     {
       title: copy("Una demo independiente para evaluación", "An independent demo for evaluation"),
